@@ -8,6 +8,8 @@ If you encounter errors or misbehaviours it is recommended to first look into th
 
 
 # Useful Links:
+
+An issue I opened when setting up the repository on my unviserity's cluster:
 https://github.com/FabianGabriel/Active_flow_control_past_cylinder_using_DRL/issues/7
 
 # Common Issues:
