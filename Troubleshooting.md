@@ -4,4 +4,4 @@ If you encounter errors or misbehaviours it is recommended to first look into th
 
 **SLURM**: ```DRL_py_beta\slurm-0123456789.out```
 
-**openFOAM**: ```DRL_py_beta\failed```
+**openFOAM**: ```DRL_py_beta\failed\log.*```
