@@ -1,6 +1,6 @@
 The following list is the product of my personal gatherings of errors, issues or things that I encountered, when setting up the repository.
 
-### Error: Permission denied/Keine Berechtigung
+## Error: Permission denied/Keine Berechtigung
 
 **Procdure:**
 
@@ -15,7 +15,7 @@ Happened when trying to start a simulation with the python_job.py
 You have to set the execute permissions for the run scripts (e.g. Allrun.singularity) in ```./DRL_py/env/base_case/agentRotatingWallVelocity/``` using ```chmod +x``` command.
 
 
-### Error: Compilter error parsing regexp: invalid escape sequence: '\u'
+## Error: Compilter error parsing regexp: invalid escape sequence: '\u'
 
 **Procdure:**
 
