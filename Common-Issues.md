@@ -2,6 +2,10 @@ The following list is the product of my personal gatherings of errors, issues or
 
 ### Error: Permission denied/Keine Berechtigung
 
+**Procdure:**
+
+Happened when trying to start a simulation with the python_job.py
+
 **Message:**
 
 ```/var/tmp/slurmd_spool/job1711768/slurm_script: Zeile 13: ./Allrun.singularity: Keine Berechtigung```
@@ -13,7 +17,8 @@ You have to set the execute permissions for the run scripts (e.g. Allrun.singula
 
 ### Error: Compilter error parsing regexp: invalid escape sequence: '\u'
 
-**Procdure**
+**Procdure:**
+
 Happened when trying to start the singularity shell of the ```of_v2021.sif``` singularity container.
 
 
