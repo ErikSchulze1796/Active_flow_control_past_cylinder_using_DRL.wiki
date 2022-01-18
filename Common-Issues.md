@@ -2,7 +2,7 @@ The following list is the product of my personal gatherings of errors, issues or
 
 ## Error: Permission denied/Keine Berechtigung
 
-**Procdure:**
+**Procedure:**
 
 Happened when trying to start a simulation with the python_job.py
 
@@ -17,7 +17,7 @@ You have to set the execute permissions for the run scripts (e.g. Allrun.singula
 
 ## Error: Compilter error parsing regexp: invalid escape sequence: '\u'
 
-**Procdure:**
+**Procedure:**
 
 Happened when trying to start the singularity shell of the ```of_v2021.sif``` singularity container.
 
@@ -81,3 +81,21 @@ main.main()
 **Solution:**
 
 Rebuilt the singularity container ```of_v2012.sif``` locally and transfer it again to the cluster and try again.
+
+## Error: Exceeded job/step memory limit at some point.
+**Procedure:**
+
+Sometimes happens when a training of the environment model is executed. The process runs for about ~1 - 2 minutes and then shutsdown.
+
+**Message:**
+```
+slurmstepd: error: Exceeded step memory limit at some point.
+slurmstepd: error: Exceeded job memory limit at some point.
+```
+
+**Solution:**
+Allocate more RAM to the processes by adding the following line to the sbatch script:
+```
+#SBATCH --mem=10000M
+```
+```10000M``` denotes the amount of RAM allocated in megabyte (MB).
